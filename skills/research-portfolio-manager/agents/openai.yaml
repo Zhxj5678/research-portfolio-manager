@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Portfolio Manager"
+  short_description: "Turn project updates into evidence-backed decisions"
+  default_prompt: "Use $research-portfolio-manager to summarize these project updates and recommend the next decision."
